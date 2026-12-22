@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.local
+data/*.sqlite
+data/*.sqlite-wal
+data/*.sqlite-shm
+!data/store.sqlite
+uploads/*
+!uploads/.gitkeep
+!uploads/svc-*.jpg
+!data/.gitkeep
+*.log
+.DS_Store

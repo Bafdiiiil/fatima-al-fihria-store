@@ -1,0 +1,90 @@
+/*
+ * FATIMA AL FIHRIA STORE — Official Logo-Derived Design System
+ * Colors sampled directly from brand-assets/logo-original.png:
+ *   - Brand Orange:   #F96938 (smartphone frame)
+ *   - Burnt Sienna:   #B04803 ("FATIMA AL FIHRIA" wordmark)
+ *   - Deep Espresso:  #6E2C00 (pencil core)
+ *   - Cocoa Brown:    #76401A (awning dark stripe)
+ *   - Kraft Apricot:  #EEA36A (notebook & "STORE" wordmark)
+ *   - Butter Peach:   #FCCF8D (awning highlight)
+ *   - Soft Cream:     #FAE5D3 (smartphone interior screen)
+ */
+
+:root {
+  /* Core brand pigments */
+  --brand-orange: #f96938;
+  --brand-orange-hover: #e55627;
+  --brand-orange-soft: #fde8df;
+  --brand-sienna: #b04803;
+  --brand-sienna-deep: #8f3902;
+  --brand-espresso: #6e2c00;
+  --brand-cocoa: #76401a;
+  --brand-apricot: #eea36a;
+  --brand-apricot-soft: #f8e5d4;
+  --brand-peach: #fccf8d;
+  --brand-sun: #fff5c2;
+  --brand-cream: #fae5d3;
+
+  /* Neutral warm editorial surfaces */
+  --surface-ivory: #fffbf7;
+  --surface-paper: #fdf6ef;
+  --surface-white: #ffffff;
+  --surface-tinted: #f7ece1;
+  --surface-espresso: #3b1c0a;
+  --surface-espresso-soft: #4e2711;
+
+  /* Typography inks (WCAG AA compliant contrast) */
+  --ink-primary: #2d1709;
+  --ink-secondary: #5c3d29;
+  --ink-muted: #7a5c48;
+  --ink-on-dark: #fff7f0;
+  --ink-on-dark-muted: #e9d5c5;
+
+  /* Structural hairlines */
+  --line-subtle: rgba(110, 44, 0, 0.1);
+  --line-medium: rgba(110, 44, 0, 0.18);
+  --line-strong: rgba(110, 44, 0, 0.28);
+
+  /* Functional semantic tones */
+  --whatsapp: #1e8e4e;
+  --whatsapp-hover: #17743f;
+  --whatsapp-soft: #e6f6ec;
+  --status-error: #b42318;
+  --status-error-bg: #fef3f2;
+  --status-success: #067647;
+  --status-success-bg: #ecfdf3;
+  --status-warn: #9a5400;
+  --status-warn-bg: #fff5e6;
+  --status-info: #1d4e89;
+  --status-info-bg: #eef4fb;
+
+  /* Font stacks */
+  --font-arabic: 'Cairo', system-ui, -apple-system, sans-serif;
+  --font-latin-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-latin-serif: 'Playfair Display', Georgia, serif;
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 30px;
+  --radius-pill: 999px;
+
+  /* Shadows (warm tinted, never harsh grey) */
+  --shadow-xs: 0 1px 2px rgba(78, 39, 17, 0.05);
+  --shadow-sm: 0 6px 18px rgba(78, 39, 17, 0.06);
+  --shadow-md: 0 14px 36px rgba(78, 39, 17, 0.09);
+  --shadow-lg: 0 24px 56px rgba(78, 39, 17, 0.12);
+  --shadow-focus: 0 0 0 3px rgba(249, 105, 56, 0.28);
+
+  /* Layout metrics */
+  --container-max: 1200px;
+  --header-height: 78px;
+  --section-py: clamp(3.5rem, 6vw, 5.5rem);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 160ms;
+  --dur-med: 280ms;
+}

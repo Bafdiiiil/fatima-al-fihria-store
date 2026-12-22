@@ -1,0 +1,26 @@
+# Render Blueprint — free-tier web service for FATIMA AL FIHRIA STORE
+# The public address will be https://fatima-al-fihria-store.onrender.com
+# (Render appends a suffix only if that name is already taken).
+# NOTE: the free plan has an ephemeral filesystem. The Docker image ships
+# data/store.sqlite + uploads/, so every deploy restores them. Edits made
+# live in the admin panel (new inquiries/media) are lost on the NEXT deploy
+# unless you export the database first — plan a persistent disk for real use.
+services:
+  - type: web
+    name: fatima-al-fihria-store
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: PUBLIC_SITE_URL
+        value: https://fatima-al-fihria-store.onrender.com
+      - key: ADMIN_EMAIL
+        value: admin@fatima-alfihria.local
+      - key: ADMIN_PASSWORD
+        sync: false
